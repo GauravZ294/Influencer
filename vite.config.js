@@ -28,6 +28,7 @@ export default defineConfig({
         room1: resolve(process.cwd(), 'room1.html'),
         room2: resolve(process.cwd(), 'room2.html'),
         room3: resolve(process.cwd(), 'room3.html'),
+        room4: resolve(process.cwd(), 'room4.html'),
       },
     },
   },
