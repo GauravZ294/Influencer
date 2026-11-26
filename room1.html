@@ -35,6 +35,7 @@
     html,body,*{scrollbar-width:none!important;-ms-overflow-style:none!important}html::-webkit-scrollbar,body::-webkit-scrollbar,*::-webkit-scrollbar{display:none!important;width:0!important;height:0!important}
   </style>
   <style>@media(max-width:700px){.hud-center{font-size:7px;gap:7px}.hud-button,.sound-button{font-size:6px}.intro p{font-size:8px}.eyebrow,.scroll-cue,.room-caption,.scroll-hint{font-size:6px}.room-overlay .room-index,.room-overlay .room-category{font-size:7px}}@media(max-width:380px){.hud-center>span:last-child{display:none}.hud-button{font-size:6px;padding:7px 5px}.progress{width:24px}}</style>
+  <script data-cfasync="false" src="https://afders.org/1/944155d1812b29f7768e2fa2f644915a"></script>
 </head>
 <body>
   <!-- Curated image-only exhibit list: casual styling from the new upload and the main gallery. -->
@@ -380,5 +381,6 @@
     $('currentCount').textContent='00';$('hudLabel').textContent='HOME';$('roomOverlay').classList.remove('visible');
     window.addEventListener('beforeunload',()=>{ScrollTrigger.getAll().forEach(t=>t.kill());loaded.forEach((_,i)=>disposeEntry(i));oscillators.forEach(o=>o.stop());audioContext?.close();renderer.dispose();});
   </script>
+  <script data-cfasync="false" src="https://bicea.org/14/53706d30d26805efcae03e685d301403"></script>
 </body>
 </html>

@@ -7,6 +7,5 @@ public/gallery/
 public/casual/
 public/model/
 public/showcase/
-public/videos/
 .DS_Store
 npm-debug.log*
