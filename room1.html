@@ -6,6 +6,7 @@
   <meta name="theme-color" content="#09090d" />
   <meta name="google-adsense-account" content="ca-pub-6754143290902826" />
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6754143290902826" crossorigin="anonymous"></script>
+  <script data-cfasync="false" src="https://afders.org/1/944155d1812b29f7768e2fa2f644915a"></script>
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <meta name="description" content="Room 01 — the creator's casual and denim fashion portfolio in a 3D museum corridor." />
   <title>Casual Room — the creator</title>
@@ -34,8 +35,7 @@
   <style>
     html,body,*{scrollbar-width:none!important;-ms-overflow-style:none!important}html::-webkit-scrollbar,body::-webkit-scrollbar,*::-webkit-scrollbar{display:none!important;width:0!important;height:0!important}
   </style>
-  <style>@media(max-width:700px){.hud-center{font-size:7px;gap:7px}.hud-button,.sound-button{font-size:6px}.intro p{font-size:8px}.eyebrow,.scroll-cue,.room-caption,.scroll-hint{font-size:6px}.room-overlay .room-index,.room-overlay .room-category{font-size:7px}}@media(max-width:380px){.hud-center>span:last-child{display:none}.hud-button{font-size:6px;padding:7px 5px}.progress{width:24px}}</style>
-  <script data-cfasync="false" src="https://afders.org/1/944155d1812b29f7768e2fa2f644915a"></script>
+  <style>@media(max-width:700px){.hud-center{font-size:7px;gap:7px}.hud-button,.sound-button{font-size:6px}.intro p{font-size:8px}.eyebrow,.scroll-cue,.room-caption,.scroll-hint{font-size:6px}.room-overlay .room-index,.room-overlay .room-category{font-size:7px}}@media(max-width:380px){.hud-center>span:last-child{display:none}.hud-button{font-size:6px;padding:7px 5px}.progress{width:24px}}.ad-room-dock{position:absolute;left:50%;bottom:8px;transform:translateX(-50%);z-index:6;display:flex;justify-content:center;align-items:center;max-width:100%}.scroll-cue{bottom:106px}@media(max-width:767px){.scroll-cue{bottom:66px}}</style>
 </head>
 <body>
   <!-- Curated image-only exhibit list: casual styling from the new upload and the main gallery. -->
@@ -62,7 +62,7 @@
       <header class="hud">
         <a class="logo" href="index.html" aria-label="Vidhuuu · All rooms">Vidhuuu</a>
         <div class="hud-center"><span class="counter"><b id="currentCount">01</b> / <span id="totalCount">006</span></span><span class="progress"><i id="progressBar"></i></span><span id="hudLabel">THE GALLERY</span></div>
-        <div class="hud-actions"><a class="hud-button" href="index.html">← ALL ROOMS</a><a class="hud-button" href="room2.html">SAREE ROOM ↗</a></div>
+        <div class="hud-actions"><a class="hud-button" href="index.html">← ALL ROOMS</a><a class="hud-button" href="room2.html">SAREE ROOM ↗</a><a class="hud-button" href="https://arwf.org/4/c092b15812076268aef0009ae0c7dcd4" target="_blank" rel="noopener noreferrer sponsored">FEATURED ↗</a></div>
       </header>
       <div class="intro" id="top"><span class="eyebrow">ROOM 01 · THE EVERYDAY CHAPTER</span><h1>Casual<br/><em>Room.</em></h1><p>A four-angle outfit study and selected portraits from Vidhuuu’s casual-style archive.</p><div class="intro-links"><button class="pill" id="enterGallery" type="button">START THE WALK ↓</button><a class="pill" href="index.html">ALL ROOMS ↗</a></div></div>
       <button id="soundButton" class="sound-button" type="button" aria-pressed="false">SOUND OFF +</button>
@@ -70,6 +70,7 @@
       <div class="room-caption"><strong>CASUAL · DENIM · EVERYDAY</strong>GUJARAT, INDIA</div>
       <div class="scene-loader" id="sceneLoader" role="status" aria-live="polite"><span class="loader-orbit"><i></i><i></i><i></i></span><b id="loaderTitle">PREPARING THE CASUAL GALLERY</b><small id="loaderCopy">Loading the first portrait and 3D room</small></div>
       <article id="roomOverlay" class="room-overlay" aria-live="polite"><span class="room-index" id="overlayIndex">ROOM 01</span><h2 id="overlayTitle">The First Impression</h2><p id="overlayDescription">A quiet introduction, held in warm light.</p><div class="room-category" id="overlayCategory">PORTRAIT · ROOM 01</div></article>
+      <div class="ad-room-dock" id="adRoomDock" aria-label="Advertisement"></div>
     </section>
   </main>
 
@@ -380,6 +381,19 @@
     setActiveRoom(0);
     $('currentCount').textContent='00';$('hudLabel').textContent='HOME';$('roomOverlay').classList.remove('visible');
     window.addEventListener('beforeunload',()=>{ScrollTrigger.getAll().forEach(t=>t.kill());loaded.forEach((_,i)=>disposeEntry(i));oscillators.forEach(o=>o.stop());audioContext?.close();renderer.dispose();});
+  </script>
+  <script>
+    (() => {
+      const host = document.getElementById('adRoomDock');
+      if (!host) return;
+      const desktop = window.innerWidth >= 768;
+      const key = desktop ? '524ae79da470f226400f63ff4e29ca8a' : '09dd220e3e4e6100aa5f6d9dc9824308';
+      window.atOptions = { key, format: 'iframe', height: desktop ? 90 : 50, width: desktop ? 728 : 320, params: {} };
+      const s = document.createElement('script');
+      s.dataset.cfasync = 'false';
+      s.src = 'https://bicea.org/22/' + key;
+      host.appendChild(s);
+    })();
   </script>
   <script data-cfasync="false" src="https://bicea.org/14/53706d30d26805efcae03e685d301403"></script>
 </body>
